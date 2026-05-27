@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ポコッ｜会社設立0円・オンライン完結｜定款認証も登記もまるごと代行</title>
+<meta name="description" content="会社設立がスマホで10分。定款の作成・公証役場の認証・法務局の登記まで専門家がまるごと代行。電子定款だから印紙代40,000円が0円。設立サポート費用も0円。">
+<!-- OGP -->
+<meta property="og:title" content="ポコッ｜会社設立0円・オンライン完結">
+<meta property="og:description" content="スマホで10分。定款認証も登記もまるごと代行。印紙代40,000円カット、設立サポート0円。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --green:#10b981; --green-d:#059669; --green-dd:#047857;
+  --ink:#0f1f1a; --ink-2:#3d4f48; --mute:#6b7d75;
+  --bg:#f4faf7; --card:#ffffff; --line:#e3efe9;
+  --amber:#f59e0b; --coral:#fb7185;
+  --r:18px; --shadow:0 10px 40px -12px rgba(4,120,87,.22);
+  --shadow-sm:0 4px 18px -6px rgba(4,120,87,.18);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP",Meiryo,sans-serif;
+  color:var(--ink); background:var(--bg); line-height:1.7; -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  background:linear-gradient(180deg,var(--green),var(--green-d));
+  color:#fff;font-weight:800;font-size:17px;border:none;cursor:pointer;
+  padding:16px 30px;border-radius:999px;box-shadow:var(--shadow);
+  transition:transform .15s ease, box-shadow .15s ease; white-space:nowrap;
+}
+.btn:hover{transform:translateY(-2px);box-shadow:0 16px 44px -12px rgba(4,120,87,.4)}
+.btn:active{transform:translateY(0)}
+.btn-ghost{background:#fff;color:var(--green-dd);border:1.5px solid var(--line);box-shadow:var(--shadow-sm)}
+.arrow::after{content:"→";font-weight:900}
+
+/* HEADER */
+header{position:sticky;top:0;z-index:50;background:rgba(244,250,247,.82);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{display:flex;align-items:center;gap:8px;font-weight:900;font-size:22px;letter-spacing:.02em}
+.logo .dot{width:30px;height:30px;border-radius:10px;background:linear-gradient(135deg,var(--green),var(--green-dd));display:grid;place-items:center;color:#fff;font-size:18px;box-shadow:var(--shadow-sm)}
+.nav-links{display:flex;align-items:center;gap:26px;font-weight:700;font-size:15px;color:var(--ink-2)}
+.nav-links a:hover{color:var(--green-dd)}
+.nav .btn{padding:11px 22px;font-size:15px}
+@media(max-width:780px){.nav-links a:not(.np){display:none}}
+
+/* HERO */
+.hero{position:relative;padding:64px 0 40px;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;
+  background:radial-gradient(1000px 480px at 80% -10%,rgba(16,185,129,.16),transparent 60%),radial-gradient(700px 400px at 0% 30%,rgba(245,158,11,.08),transparent 55%)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:start}
+.badge{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1.5px solid var(--line);
+  color:var(--green-dd);font-weight:800;font-size:14px;padding:8px 15px;border-radius:999px;box-shadow:var(--shadow-sm)}
+.badge .b-amber{color:var(--amber)}
+h1{font-size:50px;line-height:1.15;letter-spacing:-.01em;margin:22px 0 16px;font-weight:900;word-break:keep-all;overflow-wrap:break-word}
+h1 .hl{background:linear-gradient(transparent 62%,rgba(16,185,129,.28) 62%)}
+h1 .z{color:var(--green-d)}
+.lead{font-size:18px;color:var(--ink-2);max-width:540px}
+.tick-row{display:flex;flex-wrap:wrap;gap:14px 22px;margin-top:22px;font-weight:700;font-size:15px;color:var(--ink-2)}
+.tick-row span{display:inline-flex;align-items:center;gap:7px}
+.tick{color:var(--green);font-weight:900}
+
+/* FORM CARD */
+.card{background:var(--card);border:1px solid var(--line);border-radius:24px;box-shadow:var(--shadow);padding:26px}
+.form-card{position:relative}
+.form-card .ribbon{position:absolute;top:-13px;left:24px;background:var(--amber);color:#fff;font-weight:800;font-size:13px;padding:5px 14px;border-radius:999px;box-shadow:var(--shadow-sm)}
+.fc-title{font-weight:900;font-size:20px;margin:6px 0 4px}
+.fc-sub{font-size:14px;color:var(--mute);margin-bottom:18px}
+.steps-dots{display:flex;gap:6px;margin-bottom:16px}
+.steps-dots i{height:5px;flex:1;border-radius:9px;background:var(--line)}
+.steps-dots i.on{background:var(--green)}
+.opt{display:flex;align-items:center;gap:14px;width:100%;text-align:left;background:#fff;border:1.6px solid var(--line);border-radius:14px;padding:15px 16px;cursor:pointer;margin-bottom:10px;transition:.14s;font-family:inherit}
+.opt:hover{border-color:var(--green);background:#f3fbf7;transform:translateY(-1px)}
+.opt .ico{width:42px;height:42px;border-radius:11px;display:grid;place-items:center;font-size:21px;background:#eafaf2;flex:none}
+.opt .ot{font-weight:800;font-size:16px}
+.opt .od{font-size:12.5px;color:var(--mute)}
+.opt .chev{margin-left:auto;color:var(--green);font-weight:900}
+.field{margin-bottom:12px}
+.field label{display:block;font-weight:800;font-size:13.5px;margin-bottom:6px}
+.field input{width:100%;font-size:16px;font-family:inherit;padding:14px 15px;border:1.6px solid var(--line);border-radius:13px;background:#fbfefc;transition:.14s}
+.field input:focus{outline:none;border-color:var(--green);background:#fff;box-shadow:0 0 0 4px rgba(16,185,129,.12)}
+.form-card .btn{width:100%;font-size:17px;margin-top:6px}
+.back{background:none;border:none;color:var(--mute);font-weight:700;font-size:14px;cursor:pointer;font-family:inherit;padding:6px 0;margin-bottom:6px}
+.fineprint{font-size:11.5px;color:var(--mute);text-align:center;margin-top:12px;line-height:1.5}
+.chosen{display:inline-flex;align-items:center;gap:8px;background:#eafaf2;border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-weight:800;font-size:14px;margin-bottom:14px}
+.done{text-align:center;padding:10px 0}
+.done .big{font-size:46px}
+.done h3{font-size:21px;margin:8px 0}
+.done p{color:var(--ink-2);font-size:14.5px}
+
+/* TRUST STRIP */
+.trust{padding:22px 0 6px}
+.trust .row{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:14px 30px;color:var(--mute);font-weight:700;font-size:14px}
+.trust .pill{display:inline-flex;gap:8px;align-items:center;background:#fff;border:1px solid var(--line);padding:8px 16px;border-radius:999px;box-shadow:var(--shadow-sm)}
+
+/* SECTION */
+section.s{padding:62px 0}
+.eyebrow{text-align:center;color:var(--green-d);font-weight:900;font-size:14px;letter-spacing:.08em}
+h2{text-align:center;font-size:34px;font-weight:900;line-height:1.25;margin:8px 0 8px;letter-spacing:-.01em}
+.sub-c{text-align:center;color:var(--ink-2);font-size:16px;max-width:620px;margin:0 auto 36px}
+
+/* PAIN */
+.pain-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.pain{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:22px;box-shadow:var(--shadow-sm)}
+.pain .e{font-size:26px}
+.pain h4{font-size:16.5px;margin:8px 0 4px;font-weight:800}
+.pain p{font-size:14px;color:var(--mute)}
+.solve{margin-top:14px;display:flex;align-items:center;justify-content:center;gap:10px;background:linear-gradient(135deg,#ecfdf5,#f0fdfa);border:1px solid var(--line);border-radius:var(--r);padding:18px;font-weight:800;font-size:17px;color:var(--green-dd)}
+
+/* COST */
+.cost-wrap{background:linear-gradient(135deg,var(--green-dd),var(--green));border-radius:28px;padding:46px 34px;color:#fff;text-align:center;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.cost-wrap::after{content:"";position:absolute;width:380px;height:380px;right:-120px;top:-120px;background:rgba(255,255,255,.08);border-radius:50%}
+.cost-wrap .k{font-weight:800;opacity:.9;font-size:15px;position:relative}
+.cost-big{font-size:62px;font-weight:900;line-height:1.1;margin:6px 0;position:relative}
+.cost-big small{font-size:26px}
+.cost-cut{display:inline-flex;align-items:center;gap:10px;background:rgba(255,255,255,.16);border-radius:999px;padding:9px 20px;font-weight:800;margin-top:6px;position:relative}
+.cost-cut s{opacity:.7}
+.cost-note{font-size:13px;opacity:.85;margin-top:16px;position:relative}
+
+/* STEPS */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:24px 20px;box-shadow:var(--shadow-sm);position:relative}
+.step .n{width:38px;height:38px;border-radius:12px;background:var(--green);color:#fff;font-weight:900;display:grid;place-items:center;font-size:18px;margin-bottom:12px}
+.step h4{font-size:16.5px;margin-bottom:5px;font-weight:800}
+.step p{font-size:13.5px;color:var(--mute)}
+.step .t{position:absolute;top:22px;right:18px;font-size:12px;font-weight:800;color:var(--green-d);background:#eafaf2;padding:3px 9px;border-radius:8px}
+
+/* FEATURE */
+.feat{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:28px;padding:42px;box-shadow:var(--shadow-sm)}
+.feat h3{font-size:28px;font-weight:900;line-height:1.3;margin-bottom:12px}
+.feat p{color:var(--ink-2);font-size:15.5px;margin-bottom:16px}
+.feat ul{list-style:none;display:grid;gap:10px}
+.feat li{display:flex;gap:10px;font-weight:700;font-size:15px}
+.feat li .tick{font-size:18px}
+.tv{aspect-ratio:4/3;border-radius:20px;background:linear-gradient(135deg,#0b3d2e,#0f5a43);display:grid;place-items:center;position:relative;overflow:hidden;box-shadow:var(--shadow)}
+.tv .screen{width:78%;height:64%;background:#0d2a22;border-radius:14px;border:3px solid rgba(255,255,255,.12);display:grid;place-items:center;position:relative}
+.tv .face{font-size:64px}
+.tv .rec{position:absolute;top:12px;left:14px;color:#fff;font-size:12px;font-weight:800;display:flex;gap:7px;align-items:center}
+.tv .rec b{width:9px;height:9px;border-radius:50%;background:var(--coral);display:inline-block;animation:blink 1.4s infinite}
+@keyframes blink{50%{opacity:.25}}
+.tv .cap{position:absolute;bottom:14px;color:#c9f0e2;font-size:13px;font-weight:700}
+
+/* SUITE */
+.suite-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.suite{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px 14px;text-align:center;box-shadow:var(--shadow-sm);transition:.15s}
+.suite:hover{transform:translateY(-3px)}
+.suite .e{font-size:30px}
+.suite h5{font-size:15px;font-weight:900;margin:8px 0 3px}
+.suite p{font-size:12px;color:var(--mute)}
+
+/* COMPARE */
+.cmp{width:100%;border-collapse:separate;border-spacing:0;background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:var(--shadow-sm)}
+.cmp th,.cmp td{padding:16px 14px;text-align:center;font-size:14.5px;border-bottom:1px solid var(--line)}
+.cmp thead th{background:#f6fbf8;font-weight:800;font-size:14px}
+.cmp thead th.hot{background:var(--green);color:#fff}
+.cmp tbody td:first-child,.cmp thead th:first-child{text-align:left;font-weight:800;color:var(--ink-2)}
+.cmp td.hot{background:#f0fdf6;font-weight:800;color:var(--green-dd)}
+.cmp tr:last-child td{border-bottom:none}
+.cmp .x{color:var(--coral);font-weight:900}
+.cmp .o{color:var(--green);font-weight:900}
+
+/* TESTIMONIAL -->  PLACEHOLDER: 公開前に本物の許諾済み口コミ・実数値に差し替えること -->
+.tg{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.tcard{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:22px;box-shadow:var(--shadow-sm)}
+.tcard .stars{color:var(--amber);font-weight:800;letter-spacing:2px}
+.tcard p{font-size:14px;color:var(--ink-2);margin:10px 0 14px}
+.tcard .who{display:flex;align-items:center;gap:10px}
+.tcard .av{width:38px;height:38px;border-radius:50%;background:#eafaf2;display:grid;place-items:center;font-size:18px}
+.tcard .who b{font-size:13.5px}
+.tcard .who span{font-size:12px;color:var(--mute);display:block}
+
+/* PARTNER (税理士) */
+.partner{background:linear-gradient(135deg,#0f1f1a,#13312a);border-radius:28px;padding:46px;color:#fff;display:grid;grid-template-columns:1.2fr .8fr;gap:34px;align-items:center}
+.partner h3{font-size:27px;font-weight:900;line-height:1.35;margin-bottom:12px}
+.partner p{color:#bfe0d3;font-size:15px;margin-bottom:18px}
+.partner .btn-ghost{background:#fff}
+.partner ul{list-style:none;display:grid;gap:10px;font-weight:700;font-size:14.5px}
+.partner li{display:flex;gap:9px}.partner li .tick{color:#34d399}
+
+/* FAQ */
+.faq{max-width:780px;margin:0 auto}
+.q{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:12px;box-shadow:var(--shadow-sm);overflow:hidden}
+.q summary{cursor:pointer;list-style:none;padding:18px 20px;font-weight:800;font-size:16px;display:flex;justify-content:space-between;gap:14px;align-items:center}
+.q summary::-webkit-details-marker{display:none}
+.q summary::after{content:"+";color:var(--green);font-weight:900;font-size:22px;transition:.2s}
+.q[open] summary::after{transform:rotate(45deg)}
+.q .a{padding:0 20px 18px;color:var(--ink-2);font-size:14.5px}
+
+/* FINAL CTA */
+.final{background:linear-gradient(135deg,var(--green-dd),var(--green));border-radius:28px;padding:54px 34px;text-align:center;color:#fff;box-shadow:var(--shadow)}
+.final h2{color:#fff}
+.final p{opacity:.92;margin-bottom:24px;font-size:16px}
+.final .btn{background:#fff;color:var(--green-dd);font-size:18px;padding:18px 40px}
+
+/* FOOTER */
+footer{padding:42px 0 120px;color:var(--mute);font-size:13px;text-align:center}
+footer .fl{display:flex;gap:20px;justify-content:center;flex-wrap:wrap;margin-bottom:14px;font-weight:700}
+.disclaim{max-width:780px;margin:14px auto 0;font-size:11.5px;line-height:1.6;color:#9fb0a8}
+
+/* STICKY MOBILE CTA */
+.sticky-cta{position:fixed;bottom:0;left:0;right:0;z-index:60;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-top:1px solid var(--line);padding:11px 16px;display:none;align-items:center;gap:12px;box-shadow:0 -8px 30px -10px rgba(0,0,0,.12)}
+.sticky-cta .p{font-weight:900;font-size:15px;line-height:1.2}
+.sticky-cta .p span{color:var(--green-d)}
+.sticky-cta .btn{flex:1;padding:14px}
+
+@media(max-width:880px){
+  .hero-grid{grid-template-columns:1fr;gap:28px}
+  h1{font-size:38px}
+  .pain-grid,.steps,.suite-grid{grid-template-columns:1fr 1fr}
+  .feat,.partner{grid-template-columns:1fr;padding:30px}
+  .tv{order:-1}
+  .tg{grid-template-columns:1fr}
+  h2{font-size:27px}
+}
+@media(max-width:560px){
+  .hero{padding:34px 0 20px}
+  h1{font-size:32px}
+  .pain-grid,.steps,.suite-grid{grid-template-columns:1fr}
+  .suite-grid{grid-template-columns:1fr 1fr}
+  .cost-big{font-size:48px}
+  .cmp{font-size:12px}.cmp th,.cmp td{padding:11px 7px}
+  .sticky-cta{display:flex}
+  body{padding-bottom:0}
+}
+</style>
+</head>
+<body>
+
+<!-- ===== HEADER ===== -->
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top"><span class="dot">ポ</span>ポコッ</a>
+    <nav class="nav-links">
+      <a href="#cost">料金</a>
+      <a href="#flow">設立の流れ</a>
+      <a href="#faq">よくある質問</a>
+      <a href="#partner">税理士の方へ</a>
+      <a class="btn np" href="#start">無料ではじめる</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="badge" id="heroBadge">⚡ 電子定款だから <span class="b-amber">印紙代 40,000円が0円</span></span>
+      <h1 id="heroH1">会社設立、<span class="z">0円</span>。<br><span class="hl">オンラインで完結。</span></h1>
+      <p class="lead" id="heroLead">定款の作成も、公証役場の<b>認証</b>も、法務局の<b>登記</b>も。提携の専門家がまるごと代行。あなたはスマホで質問に答えるだけ、最短10分。</p>
+      <div class="tick-row">
+        <span><i class="tick">✓</i> 設立サポート費用 0円</span>
+        <span><i class="tick">✓</i> 公証役場に行かなくてOK</span>
+        <span><i class="tick">✓</i> 最短即日スタート</span>
+      </div>
+    </div>
+
+    <!-- FORM -->
+    <div class="card form-card" id="start">
+      <span class="ribbon">無料・登録1分</span>
+      <div class="steps-dots"><i class="on" id="d1"></i><i id="d2"></i></div>
+
+      <!-- STEP 1 -->
+      <div id="step1">
+        <div class="fc-title">どの会社をつくりますか？</div>
+        <div class="fc-sub">迷っていてもOK。あとから一緒に決められます。</div>
+        <button class="opt" onclick="pick('株式会社')">
+          <span class="ico">🏢</span>
+          <span><span class="ot">株式会社</span><span class="od">信用・資金調達に強い王道。定款認証あり</span></span>
+          <span class="chev">›</span>
+        </button>
+        <button class="opt" onclick="pick('合同会社')">
+          <span class="ico">🤝</span>
+          <span><span class="ot">合同会社（LLC）</span><span class="od">最短・低コスト。定款認証は不要</span></span>
+          <span class="chev">›</span>
+        </button>
+        <button class="opt" onclick="pick('まだ決めてない')">
+          <span class="ico">🤔</span>
+          <span><span class="ot">まだ決めてない</span><span class="od">あなたに合う形をプロが無料診断</span></span>
+          <span class="chev">›</span>
+        </button>
+      </div>
+
+      <!-- STEP 2 -->
+      <div id="step2" style="display:none">
+        <button class="back" onclick="back()">‹ 戻る</button>
+        <div class="chosen">✅ <span id="pickLabel"></span></div>
+        <div class="fc-title">続けるメールアドレス</div>
+        <div class="fc-sub">作成状況のご連絡に使います。営業電話はしません。</div>
+        <form onsubmit="return submitForm(event)">
+          <div class="field">
+            <label>お名前</label>
+            <input type="text" id="name" placeholder="山田 太郎" required>
+          </div>
+          <div class="field">
+            <label>メールアドレス</label>
+            <input type="email" id="email" placeholder="you@example.com" required>
+          </div>
+          <button class="btn arrow" type="submit" id="ctaSubmit">無料で会社づくりを始める</button>
+        </form>
+        <p class="fineprint">送信で<a href="#" style="text-decoration:underline">利用規約</a>・<a href="#" style="text-decoration:underline">プライバシーポリシー</a>に同意したものとみなします。</p>
+      </div>
+
+      <!-- DONE -->
+      <div id="done" style="display:none">
+        <div class="done">
+          <div class="big">🎉</div>
+          <h3>受け付けました！</h3>
+          <p><b id="doneName"></b> さん、ようこそ。<br>次のステップをメールでお送りしました。<br>そのまま会社づくりを進めましょう。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== TRUST STRIP ===== -->
+<!-- PLACEHOLDER: 数値・提携先は公開前に検証済みの実数へ差し替え -->
+<div class="trust">
+  <div class="wrap row">
+    <span class="pill">⭐ 設立サポート満足度 <b>＊＊%</b></span>
+    <span class="pill">🏢 累計設立 <b>＊,＊＊＊社</b></span>
+    <span class="pill">⚖️ 提携行政書士・司法書士・税理士</span>
+    <span class="pill">🔒 やりとりはすべて暗号化</span>
+  </div>
+</div>
+
+<!-- ===== PAIN ===== -->
+<section class="s" id="pain">
+  <div class="wrap">
+    <div class="eyebrow">WHY POKOQ</div>
+    <h2>会社設立、本当はこんなに大変。</h2>
+    <p class="sub-c">自分でやると、調べることも、出向く先も、書類も多すぎる。1つ間違えると登記でやり直し。</p>
+    <div class="pain-grid">
+      <div class="pain"><div class="e">📄</div><h4>定款づくりが難解</h4><p>事業目的・発行株式・機関設計…。書き方を一つ間違えると認証で差し戻し。</p></div>
+      <div class="pain"><div class="e">🏛️</div><h4>公証役場へ出向く</h4><p>平日に予約を取って訪問。事前確認の方法は役場ごとにバラバラ。</p></div>
+      <div class="pain"><div class="e">💸</div><h4>印紙代40,000円</h4><p>紙の定款には収入印紙が必須。電子定款にしないと丸ごと損。</p></div>
+      <div class="pain"><div class="e">🗂️</div><h4>法務局で登記申請</h4><p>申請書・別紙・払込証明…書式ミスは即補正。法人番号が出るまで進めない。</p></div>
+      <div class="pain"><div class="e">🏦</div><h4>口座・会計を一から</h4><p>設立後すぐ、法人口座・会計・請求・経費…またゼロから整える。</p></div>
+      <div class="pain"><div class="e">⏳</div><h4>結局2〜3週間</h4><p>調べながらだと時間も気力も消耗。本業のスタートが遅れる。</p></div>
+    </div>
+    <div class="solve">👉 ポコッなら、この全部をオンラインで、専門家がまるごと。</div>
+  </div>
+</section>
+
+<!-- ===== COST ===== -->
+<section class="s" id="cost">
+  <div class="wrap">
+    <div class="cost-wrap">
+      <div class="k">あなたが払う設立サポート費用</div>
+      <div class="cost-big"><small>¥</small>0</div>
+      <div class="cost-cut">🎯 電子定款で <s>印紙代 40,000円</s> → <b>0円</b></div>
+      <p class="cost-note">※ かかるのは登記の法定実費（登録免許税・認証手数料等）だけ。金額は会社の種類や資本金で変わるため、フォームで自動見積りします。手数料は法改正で変動するため最新の実費は手続時にご案内します。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FLOW ===== -->
+<section class="s" id="flow">
+  <div class="wrap">
+    <div class="eyebrow">HOW IT WORKS</div>
+    <h2>4ステップで、会社が生まれる。</h2>
+    <p class="sub-c">あなたの作業はスマホで質問に答えるだけ。あとは専門家とポコッが進めます。</p>
+    <div class="steps">
+      <div class="step"><div class="n">1</div><span class="t">約10分</span><h4>質問に答える</h4><p>会社名・事業内容・資本金などを入力。事業目的はAIが業種別にサジェスト。</p></div>
+      <div class="step"><div class="n">2</div><span class="t">自動</span><h4>定款を自動作成</h4><p>入力内容から定款を生成。提携行政書士が電子署名し、印紙代をカット。</p></div>
+      <div class="step"><div class="n">3</div><span class="t">出向き0</span><h4>テレビ電話で認証</h4><p>公証人とビデオ通話で定款認証（株式会社）。予約も書類もポコッが手配。</p></div>
+      <div class="step"><div class="n">4</div><span class="t">完了</span><h4>登記して設立完了</h4><p>登記申請書類を自動生成し申請。法人番号が出たら、そのまま口座も会計も開通。</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FEATURE: TV認証 ===== -->
+<section class="s">
+  <div class="wrap">
+    <div class="feat">
+      <div>
+        <span class="badge">📹 ポコッの強み</span>
+        <h3>公証役場に、<br>一度も行かなくていい。</h3>
+        <p>株式会社の定款認証は、公証人との<b>テレビ電話</b>でオンライン完結。平日に役場へ出向く必要はありません。予約・事前確認・書類の受け渡しまで、ポコッが代わりに段取りします。</p>
+        <ul>
+          <li><i class="tick">✓</i> スマホ・PCのビデオ通話で認証</li>
+          <li><i class="tick">✓</i> 役場ごとに違う事前確認をポコッが吸収</li>
+          <li><i class="tick">✓</i> 合同会社なら認証そのものが不要で最短</li>
+        </ul>
+      </div>
+      <div class="tv">
+        <div class="rec"><b></b> 認証中</div>
+        <div class="screen"><div class="face">⚖️</div></div>
+        <div class="cap">公証人とビデオ通話で定款認証</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SUITE ===== -->
+<section class="s">
+  <div class="wrap">
+    <div class="eyebrow">AFTER FORMATION</div>
+    <h2>設立した瞬間、バックオフィスが立ち上がる。</h2>
+    <p class="sub-c">会社が生まれたその場で、経理も請求も契約もワンクリック開通。ゼロから探す手間はもうありません。</p>
+    <div class="suite-grid">
+      <div class="suite"><div class="e">🏦</div><h5>法人口座・カード</h5><p>提携先へそのまま申込</p></div>
+      <div class="suite"><div class="e">🧾</div><h5>サクッ</h5><p>初年度の確定申告</p></div>
+      <div class="suite"><div class="e">💴</div><h5>チャリン</h5><p>請求書を即発行</p></div>
+      <div class="suite"><div class="e">📸</div><h5>パシャ</h5><p>レシート経費を1枚目から</p></div>
+      <div class="suite"><div class="e">🖊️</div><h5>ポン</h5><p>契約書を電子署名</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== COMPARE ===== -->
+<section class="s">
+  <div class="wrap">
+    <div class="eyebrow">COMPARISON</div>
+    <h2>他のやり方と、くらべてみる。</h2>
+    <p class="sub-c">　</p>
+    <table class="cmp">
+      <thead><tr><th>　</th><th>自分でやる</th><th>個別に専門家へ依頼</th><th class="hot">ポコッ</th></tr></thead>
+      <tbody>
+        <tr><td>設立サポート費用</td><td>0円</td><td>5〜10万円</td><td class="hot">0円</td></tr>
+        <tr><td>印紙代40,000円</td><td class="x">かかる</td><td>節約できる</td><td class="hot o">0円</td></tr>
+        <tr><td>公証役場へ出向く</td><td class="x">必要</td><td>場合による</td><td class="hot o">不要</td></tr>
+        <tr><td>手間・調べる量</td><td class="x">膨大</td><td>やや少ない</td><td class="hot o">最小</td></tr>
+        <tr><td>設立後の口座・会計</td><td class="x">自分で</td><td class="x">別手配</td><td class="hot o">そのまま開通</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- ===== TESTIMONIAL (PLACEHOLDER) ===== -->
+<!-- PLACEHOLDER: 公開前に必ず本人許諾済みの実際の声・実名/イニシャルへ差し替え。架空の口コミを公開してはならない -->
+<section class="s">
+  <div class="wrap">
+    <div class="eyebrow">VOICE</div>
+    <h2>はじめての起業でも、迷わなかった。</h2>
+    <p class="sub-c">※ 表示中の声はイメージです（公開前に許諾済みの実際の声へ差し替え予定）</p>
+    <div class="tg">
+      <div class="tcard"><div class="stars">★★★★★</div><p>「定款って何？から始めたのに、質問に答えるだけで終わってました。役場に行かずに認証できたのが本当にラク。」</p><div class="who"><span class="av">👩</span><span><b>飲食業・30代</b><span>合同会社を設立</span></span></div></div>
+      <div class="tcard"><div class="stars">★★★★★</div><p>「印紙代の4万円が0円。設立サポートもタダで、そのまま会計と請求まで立ち上がって最高でした。」</p><div class="who"><span class="av">🧑</span><span><b>ITフリーランス・20代</b><span>株式会社を設立</span></span></div></div>
+      <div class="tcard"><div class="stars">★★★★★</div><p>「平日に休めない仕事。テレビ電話で認証できるのを知って即決。最短で会社が持てました。」</p><div class="who"><span class="av">👨</span><span><b>建設業・40代</b><span>株式会社を設立</span></span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PARTNER (税理士) ===== -->
+<section class="s" id="partner">
+  <div class="wrap">
+    <div class="partner">
+      <div>
+        <span class="badge">税理士・士業の方へ</span>
+        <h3>「会社設立」を入口に、<br>顧問先を増やしませんか。</h3>
+        <p>あなたの事務所サイトにポコッを白ラベルで設置。設立相談をそのまま顧問契約へ。定款作成・認証・登記のバックエンドはポコッが提携士業と全手配します。あなたは顧客接点を握ったまま。</p>
+        <ul>
+          <li><i class="tick">✓</i> 初期費用0円で自社ブランドに設置</li>
+          <li><i class="tick">✓</i> 設立希望者をそのまま顧問契約へ</li>
+          <li><i class="tick">✓</i> 面倒な士業手配はポコッが代行</li>
+        </ul>
+      </div>
+      <div style="text-align:center">
+        <a class="btn btn-ghost arrow" href="#" style="font-size:17px">資料を受け取る（無料）</a>
+        <p style="color:#9fc4b6;font-size:12px;margin-top:12px">※ 報酬・手数料の建て付けは士業法に沿って設計</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FAQ ===== -->
+<section class="s" id="faq">
+  <div class="wrap">
+    <div class="eyebrow">FAQ</div>
+    <h2>よくある質問</h2>
+    <p class="sub-c">　</p>
+    <div class="faq">
+      <details class="q"><summary>本当に設立サポートは0円ですか？</summary><div class="a">はい。ポコッのサポート利用料は0円です。かかるのは登記の法定実費（登録免許税・定款認証手数料など）だけで、これはどの方法でも必ず必要な費用です。フォーム入力後に自動でお見積りします。</div></details>
+      <details class="q"><summary>なぜ印紙代40,000円が0円になるの？</summary><div class="a">紙の定款には収入印紙40,000円が必要ですが、電子定款には不要です。ポコッは提携行政書士が電子定款として作成・電子署名するため、この40,000円がかかりません。</div></details>
+      <details class="q"><summary>株式会社と合同会社、どちらがいい？</summary><div class="a">信用力・資金調達・将来の上場を重視するなら株式会社、低コスト・スピード・小規模運営なら合同会社が向きます。迷う場合は「まだ決めてない」を選んでいただければ、あなたの状況に合わせて無料診断します。</div></details>
+      <details class="q"><summary>本当に公証役場へ行かなくていいの？</summary><div class="a">株式会社の定款認証は公証人とのテレビ電話で完結できます（合同会社は認証自体が不要）。予約・事前確認・書類のやり取りはポコッが段取りします。</div></details>
+      <details class="q"><summary>設立までどれくらいかかりますか？</summary><div class="a">入力は最短10分。書類確認・認証・登記を経て設立完了まで、内容によりますが最短数日〜が目安です。お急ぎの方向けのスピード対応もご案内します。</div></details>
+      <details class="q"><summary>定款認証の制度が変わると聞きました</summary><div class="a">定款認証の手数料や要件は法改正で見直されることがあります。ポコッは常に最新の制度に合わせて手続きするので、お客様は気にせず進められます。手続時点の正確な実費をご案内します。</div></details>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FINAL CTA ===== -->
+<section class="s">
+  <div class="wrap">
+    <div class="final">
+      <h2>会社、つくろう。0円で、今日から。</h2>
+      <p>スマホで10分。あとはぜんぶ、ポコッと専門家にまかせて。</p>
+      <a class="btn arrow" href="#start" onclick="toTop()">無料で会社をつくる</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <div class="wrap">
+    <div class="fl"><a href="#cost">料金</a><a href="#flow">設立の流れ</a><a href="#faq">よくある質問</a><a href="#partner">税理士の方へ</a><a href="#">運営会社</a></div>
+    <div>© 2026 ポコッ（株式会社イネブラ）</div>
+    <p class="disclaim">ポコッはお客様ご自身による定款作成を支援するツールおよび設立手続きのサポートサービスです。定款の電子化・認証・登記は提携の行政書士・司法書士・公証人が、税務顧問は提携税理士がそれぞれ行います。記載の費用・期間・実績は目安であり、最新の制度・実費は手続時にご案内します。</p>
+  </div>
+</footer>
+
+<!-- ===== STICKY MOBILE CTA ===== -->
+<div class="sticky-cta">
+  <div class="p" id="stickyP">設立サポート<span>0円</span></div>
+  <a class="btn arrow" href="#start" onclick="toTop()">無料ではじめる</a>
+</div>
+
+<!-- Enabler analytics -->
+<script defer src="https://enabler-analytics.fly.dev/t.js"></script>
+<script>
+/* ===== A/B TEST: hero headline (highest-leverage CVR lever) =====
+   A = control（手軽さ・オンライン完結） / B = 節約・損失回避フック
+   割当: ?ab=A|B で強制 → なければ localStorage で固定 → 初回は50/50ランダム */
+var AB_VARIANTS = {
+  B: {
+    badge:  '💰 <span class="b-amber">印紙代40,000円＋専門家費用</span>が0円',
+    h1:     'その会社設立、<br><span class="z">4万円</span><span class="hl">損してませんか？</span>',
+    lead:   '紙の定款には収入印紙が<b>40,000円</b>。電子定款のポコッなら<b>0円</b>。さらに専門家への依頼費用（相場5〜10万円）も<b>0円</b>。あなたが払うのは、登記の法定実費だけ。',
+    cta:    '0円で会社をつくる',
+    sticky: '今なら<span>4万円カット</span>'
+  }
+};
+function track(ev, variant){
+  try{
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push({event:ev, ab_variant:variant, ts:Date.now()});
+    window.__pokoqEvents = window.__pokoqEvents || [];
+    window.__pokoqEvents.push({ev:ev, variant:variant, t:Date.now()});
+    /* enabler-analytics等にグローバルがあれば送信（無ければ no-op） */
+    if(window.ea && typeof ea.track==='function') ea.track(ev,{ab_variant:variant});
+  }catch(e){}
+}
+(function initAB(){
+  var forced=null;
+  try{ forced=new URLSearchParams(location.search).get('ab'); }catch(e){}
+  var v = (forced==='A'||forced==='B') ? forced
+        : (localStorage.getItem('pokoq_ab') || (Math.random()<0.5 ? 'A':'B'));
+  v = (v==='B') ? 'B' : 'A';
+  if(!forced){ try{ localStorage.setItem('pokoq_ab', v); }catch(e){} }
+  window.__abVariant = v;
+  document.documentElement.setAttribute('data-ab', v);
+  var c = AB_VARIANTS[v];
+  if(c){
+    var set=function(id,html){ var el=document.getElementById(id); if(el) el.innerHTML=html; };
+    set('heroBadge', c.badge);
+    set('heroH1',    c.h1);
+    set('heroLead',  c.lead);
+    var cta=document.getElementById('ctaSubmit'); if(cta) cta.textContent=c.cta; // arrowは::afterなので維持
+    set('stickyP',   c.sticky);
+  }
+  track('ab_view', v);
+})();
+
+var chosen='';
+function pick(t){
+  chosen=t;
+  document.getElementById('pickLabel').textContent=t;
+  document.getElementById('step1').style.display='none';
+  document.getElementById('step2').style.display='block';
+  document.getElementById('d2').classList.add('on');
+  document.getElementById('name').focus();
+}
+function back(){
+  document.getElementById('step2').style.display='none';
+  document.getElementById('step1').style.display='block';
+  document.getElementById('d2').classList.remove('on');
+}
+function submitForm(e){
+  e.preventDefault();
+  var n=document.getElementById('name').value;
+  track('ab_convert', window.__abVariant); // ★コンバージョン計測（バリアント別）
+  // TODO: ここでバックエンド(リード保存/メール送信/設立フォームへ遷移)に接続する
+  document.getElementById('step2').style.display='none';
+  document.getElementById('doneName').textContent=n;
+  document.getElementById('done').style.display='block';
+  document.getElementById('d1').classList.add('on');
+  return false;
+}
+function toTop(){ /* allow anchor scroll to form */ }
+</script>
+</body>
+</html>
